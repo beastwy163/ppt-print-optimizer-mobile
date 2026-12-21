@@ -1,0 +1,4 @@
+const CACHE="ppt-optimizer-1797853663338"; const ASSETS=["/ppt-print-optimizer-mobile/","/ppt-print-optimizer-mobile/apple-touch-icon.png","/ppt-print-optimizer-mobile/assets/index-D-4jvNSD.js","/ppt-print-optimizer-mobile/icon-192.png","/ppt-print-optimizer-mobile/icon-512.png","/ppt-print-optimizer-mobile/index.html","/ppt-print-optimizer-mobile/manifest.webmanifest"];
+self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting()));});
+self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('ppt-optimizer-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));});
+self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||new URL(e.request.url).origin!==self.location.origin)return; e.respondWith(caches.match(e.request).then(hit=>hit||fetch(e.request)));});

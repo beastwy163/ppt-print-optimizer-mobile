@@ -1,0 +1,22 @@
+{
+  "name": "PPT Print Optimizer Mobile",
+  "short_name": "PPT Optimizer",
+  "description": "离线 PPTX 文字提取和紧凑 A4 打印",
+  "start_url": "/ppt-print-optimizer-mobile/",
+  "scope": "/ppt-print-optimizer-mobile/",
+  "display": "standalone",
+  "background_color": "#f7f9fc",
+  "theme_color": "#09245c",
+  "icons": [
+    {
+      "src": "/ppt-print-optimizer-mobile/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/ppt-print-optimizer-mobile/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
